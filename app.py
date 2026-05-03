@@ -348,7 +348,7 @@ elif current == "Component Weight Check":
 elif current == "Regulation File":
     st.header("Regulation File")
 
-    pdf_url = "https://drive.google.com/file/d/1lBlMZvSIRSAXkw9vHTBJVE3g9Sx3XWHB/preview"
+    pdf_url = "https://drive.google.com/file/d/1lBlMZvSIRSAXkw9vHTBJVE3g9Sx3XWHB/view?usp=sharing"
 
     st.markdown(
         f"""
